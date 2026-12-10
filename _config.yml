@@ -1,2 +1,21 @@
 title: FlyRank QA Field Notes
 baseurl: /flyrank-cms-qa-field-notes
+defaults:
+  - scope:
+      path: "content/en/grip-strength"
+      type: pages
+    values:
+      layout: default
+      permalink: "/en/grip-strength/:basename/"
+  - scope:
+      path: "content/en/home-workouts"
+      type: pages
+    values:
+      layout: default
+      permalink: "/en/home-workouts/:basename/"
+  - scope:
+      path: "content/en/hydration"
+      type: pages
+    values:
+      layout: default
+      permalink: "/en/hydration/:basename/"
